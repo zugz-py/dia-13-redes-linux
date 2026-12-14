@@ -11,4 +11,4 @@ Comandos de rede no Linux aplicados à rotina de SOC Júnior
 
 ## Conclusão
 
-Hoje aprendi a identificar endereços IP, rotas de rede, gateway e portas abertas. 
+Hoje aprendi a identificar endereços IP, rotas de rede, gateway e portas abertas.
