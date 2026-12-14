@@ -11,4 +11,4 @@ Comandos de rede no Linux aplicados à rotina de SOC Júnior
 
 ## Conclusão
 
-Hoje aprendi a identificar endereços IP, rotas de rede, gateway e portas abertas. Também aprendi a testar a conectividade e identificar protocolos TCP e UDP. Esses conhecimentos ajudam na investigação de conexões e atividades suspeitas no SOC.
+Hoje aprendi a identificar endereços IP, rotas de rede, gateway e portas abertas. 
